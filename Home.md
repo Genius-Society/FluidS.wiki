@@ -37,13 +37,13 @@ Next, the convection terms are calculated. Since the velocity field and density 
     <img width="315" src="https://github.com/george-chou/FluidS/raw/master/cover/w5.PNG"/>
 </div>
 
-Now let _a bar(**x**0 ,t) = a(**P**(**x**0 ,t))_ be the value of the field along the characteristic line passing through the point _**x**0_ at time _t = 0_. The following difference law chain can calculate the rate of change of this quantity with time:
+Now let _a-bar(**x**0 ,t) = a(**P**(**x**0 ,t))_ be the value of the field along the characteristic line passing through the point _**x**0_ at time _t = 0_. The following difference law chain can calculate the rate of change of this quantity with time:
 
 <div align=center>
     <img width="175" src="https://github.com/george-chou/FluidS/raw/master/cover/w6.PNG"/>
 </div>
 
-It indicates that the value of this scalar is not consistent along the curve. In particular, we have _a bar(**x**0, t) = a bar(**x**0, 0) = a0(**x**0)_. Therefore, the first field and the characteristic line can completely define the solution to the convection problem. The field at a given time _t_ and position _**x**_ can be calculated by _**x**_ back to the previous position along the characteristic line in real-time to get the point _**x**0_, and then approximate the first field at that point:
+It indicates that the value of this scalar is not consistent along the curve. In particular, we have _a-bar(**x**0, t) = a-bar(**x**0, 0) = a0(**x**0)_. Therefore, the first field and the characteristic line can completely define the solution to the convection problem. The field at a given time _t_ and position _**x**_ can be calculated by _**x**_ back to the previous position along the characteristic line in real-time to get the point _**x**0_, and then approximate the first field at that point:
 
 <div align=center>
     <img width="175" src="https://github.com/george-chou/FluidS/raw/master/cover/w7.PNG"/>

@@ -37,13 +37,13 @@ Next, the convection terms are calculated. Since the velocity field and density 
     <img width="315" src="https://github.com/george-chou/FluidS/raw/master/cover/w5.PNG"/>
 </div>
 
-Now let _a(**x**0 ,t) = a(**P**(**x**0 ,t))_ be the value of the field along the characteristic line passing through the point _**x**0_ at time _t = 0_. The following difference law chain can calculate the rate of change of this quantity with time:
+Now let _a bar(**x**0 ,t) = a(**P**(**x**0 ,t))_ be the value of the field along the characteristic line passing through the point _**x**0_ at time _t = 0_. The following difference law chain can calculate the rate of change of this quantity with time:
 
 <div align=center>
     <img width="175" src="https://github.com/george-chou/FluidS/raw/master/cover/w6.PNG"/>
 </div>
 
-It indicates that the value of this scalar is not consistent along the curve. In particular, we have _a(**x**0, t) = a(**x**0, 0) = a0(**x**0)_. Therefore, the first field and the characteristic line can completely define the solution to the convection problem. The field at a given time _t_ and position _**x**_ can be calculated by _**x**_ back to the previous position along the characteristic line in real-time to get the point _**x**0_, and then approximate the first field at that point:
+It indicates that the value of this scalar is not consistent along the curve. In particular, we have _a bar(**x**0, t) = a bar(**x**0, 0) = a0(**x**0)_. Therefore, the first field and the characteristic line can completely define the solution to the convection problem. The field at a given time _t_ and position _**x**_ can be calculated by _**x**_ back to the previous position along the characteristic line in real-time to get the point _**x**0_, and then approximate the first field at that point:
 
 <div align=center>
     <img width="175" src="https://github.com/george-chou/FluidS/raw/master/cover/w7.PNG"/>
@@ -97,13 +97,13 @@ After the Poisson problem's discretization, a sparse linear system is obtained w
     <img width="135" src="https://github.com/george-chou/FluidS/raw/master/cover/w15.PNG"/>
 </div>
 
-The gradient operator _∇_ in Fourier space can be equivalent to multiplying by _**ik**_, where _**i**^2 = −1_. In this way, the calculation of the previous diffusion operator and projection operator will become very simple:
+The gradient operator _∇_ in Fourier space can be equivalent to multiplying by _i**k**_, where _i^2 = −1_. In this way, the calculation of the previous diffusion operator and projection operator will become very simple:
 
 <div align=center>
     <img width="275" src="https://github.com/george-chou/FluidS/raw/master/cover/w16.PNG"/>
 </div>
 
-, where _k = |**k**|_. The operator _**P**_ maps the vector _**w**(**k**)_ to a relatively regular region for wavelet _**k**_. The Fourier transform of the velocity in the passive field therefore, always remains orthogonal to the wavelet. The diffusion operator can be regarded as a filter whose attenuation is proportional to the time step and the viscosity coefficient. Therefore, we can completely convert the solution operator into two routes. Both are optimized with the following _O(NlogN)_ complexity FFT algorithm:
+, where _k = |**k**|_. The operator _**^P**_ maps the vector _**^w**(**k**)_ to a relatively regular region for wavelet _**k**_. The Fourier transform of the velocity in the passive field therefore, always remains orthogonal to the wavelet. The diffusion operator can be regarded as a filter whose attenuation is proportional to the time step and the viscosity coefficient. Therefore, we can completely convert the solution operator into two routes. Both are optimized with the following _O(NlogN)_ complexity FFT algorithm:
 
 <div align=center>
     <img width="615" src="https://github.com/george-chou/FluidS/raw/master/cover/w17.PNG"/>

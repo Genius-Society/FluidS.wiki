@@ -37,7 +37,7 @@ Next, the convection terms are calculated. Since the velocity field and density 
     <img width="315" src="https://github.com/george-chou/FluidS/raw/master/cover/w5.PNG"/>
 </div>
 
-Now let _a-bar(**x**0 ,t) = a(**P**(**x**0 ,t))_ be the value of the field along the characteristic line passing through the point _**x**0_ at time _t = 0_. The following difference law chain can calculate the rate of change of this quantity with time:
+Now let _a-bar(**x**0, t) = a(**P**(**x**0, t))_ be the value of the field along the characteristic line passing through the point _**x**0_ at time _t = 0_. The following difference law chain can calculate the rate of change of this quantity with time:
 
 <div align=center>
     <img width="175" src="https://github.com/george-chou/FluidS/raw/master/cover/w6.PNG"/>

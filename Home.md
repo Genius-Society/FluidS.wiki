@@ -31,13 +31,13 @@ Next, the convection terms are calculated. Since the velocity field and density 
     <img width="355" src="https://github.com/george-chou/FluidS/raw/master/cover/w4.PNG"/>
 </div>
 
-, where a is a scalar field, _**v**_ is a stable vector field, and _a0_ is the first field at time _t=0_. Use _**P**(**x**0, t)_ to represent the characteristic line of the vector field _**v**_ at time _t = 0_ passing through the point _**x**0_:
+, where a is a scalar field, _**v**_ is a stable vector field, and _a0_ is the first field at time _t = 0_. Use _**P**(**x**0, t)_ to represent the characteristic line of the vector field _**v**_ at time _t = 0_ passing through the point _**x**0_:
 
 <div align=center>
     <img width="315" src="https://github.com/george-chou/FluidS/raw/master/cover/w5.PNG"/>
 </div>
 
-Now let _a-bar(**x**0, t) = a(**P**(**x**0, t))_ be the value of the field along the characteristic line passing through the point _**x**0_ at time _t = 0_. The following difference law chain can calculate the rate of change of this quantity with time:
+Now let _a(**x**0, t) = a(**P**(**x**0, t))_ be the value of the field along the characteristic line passing through the point _**x**0_ at time _t = 0_. The following difference law chain can calculate the rate of change of this quantity with time:
 
 <div align=center>
     <img width="175" src="https://github.com/george-chou/FluidS/raw/master/cover/w6.PNG"/>
